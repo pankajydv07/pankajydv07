@@ -1,0 +1,30 @@
+{
+  "login": "pankajydv07",
+  "exclude_pr_owners": ["pankajydv07", "pankajydv08"],
+  "links": [
+    ["portfolio", "Portfolio"],
+    ["linkedin", "LinkedIn"],
+    ["x", "X / Twitter"],
+    ["email", "Email"]
+  ],
+  "projects": [
+    {"id": "forge-ai", "name": "ForgeAI", "glyph": "loop",
+     "lines": ["Turns a one-paragraph brief and a folder", "of documents into a working RAG agent,", "then tests and repairs it by itself."],
+     "stack": "Python · RAG · evals"},
+    {"id": "vectordb-engine", "name": "VectorDB Engine", "glyph": "graph",
+     "lines": ["Vector search written from scratch: HNSW", "index, write-ahead log, metadata filters.", "96.2% recall@10 at 286 µs per query."],
+     "stack": "Go · gRPC · Prometheus"},
+    {"id": "swaraj", "name": "SWARAJ", "glyph": "sealed",
+     "lines": ["Air-gapped desktop workbench for", "confidential industrial work. Local models,", "sandboxed tools, no data leaves the machine."],
+     "stack": "Rust · Tauri · Python · Ollama"},
+    {"id": "mediagent", "name": "MediAgent", "glyph": "pulse",
+     "lines": ["A team of agents that works through a", "clinical case and streams its reasoning live.", "2nd of 200+ teams at Prakalp 2026."],
+     "stack": "LangGraph · FastAPI · Celery · Next.js"},
+    {"id": "voice", "name": "Voice Orchestrator", "glyph": "wave",
+     "lines": ["Multi-tenant SaaS that calls sales leads,", "holds the qualifying conversation and", "scores the outcome."],
+     "stack": "LangGraph · Vapi · FastAPI · Next.js"},
+    {"id": "rag-eval", "name": "RAG Evaluation", "glyph": "versus",
+     "lines": ["Hybrid retrieval with reranking, an LLM", "judge for every answer, and head-to-head", "A/B tests between models."],
+     "stack": "FastAPI · pgvector · Groq · Nebius"}
+  ]
+}
