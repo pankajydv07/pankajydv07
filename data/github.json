@@ -366,7 +366,8 @@
   "2026-12-19": 0,
   "2026-12-20": 0,
   "2026-12-21": 2,
-  "2026-12-22": 14
+  "2026-12-22": 14,
+  "2026-12-23": 6
  },
  "repos": [
   {
@@ -398,12 +399,6 @@
    "url": "https://github.com/pankajydv07/candidate_kit",
    "language": "Python",
    "pushed": "2026-10-12"
-  },
-  {
-   "name": "p4nkaj-portfolio",
-   "url": "https://github.com/pankajydv07/p4nkaj-portfolio",
-   "language": "TypeScript",
-   "pushed": "2026-09-24"
   },
   {
    "name": "SpotFix",
